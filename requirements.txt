@@ -1,0 +1,9 @@
+# Additional Python packages (core bioinformatics from conda)
+# Biopython, pandas, abnumber, ANARCI installed via conda in Dockerfile
+
+# API and utilities
+python-multipart>=0.0.6
+pydantic-settings>=2.0.0
+
+# Optional: structure/stability prediction integrations
+# requests>=2.31.0
